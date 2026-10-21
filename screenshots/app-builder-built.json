@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Lowtown",
+      "hasCanvas": true,
+      "bodyTextLen": 354,
+      "bodyTextHash": "fff4c5914d2b008e99f297ac25c70c1bbf7bc1384d61e31b46391df4dae4ab8b",
+      "bodyTextPrefix": "DISTRICT SANDBOX Lowtown SCRAP 0 CONDITION Pause Restart WASD or",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Lowtown",
+      "hasCanvas": true,
+      "bodyTextLen": 354,
+      "bodyTextHash": "fff4c5914d2b008e99f297ac25c70c1bbf7bc1384d61e31b46391df4dae4ab8b",
+      "bodyTextPrefix": "DISTRICT SANDBOX Lowtown SCRAP 0 CONDITION Pause Restart WASD or",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
